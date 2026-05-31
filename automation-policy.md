@@ -95,11 +95,7 @@ This includes contributions cut-and-pasted by a person from another source.
 
 Agents are allowed to post comments on existing issues or pull requests.
 
-#### issues
-
-Agents may create issues or submit security vulnerability reports.
-
-#### issues
+#### issue
 
 Agents may create issues or submit security vulnerability reports.
 
