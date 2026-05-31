@@ -261,6 +261,12 @@ This is discouraged.
 }
 ```
 
+## Perl Module Support
+
+- [Dist::AutomationPolicy](https://metacpan.org/pod/Dist::AutomationPolicy)
+
+- [Dist::Zilla::Plugin::AutomationPolicy](https://metacpan.org/pod/Dist::Zilla::Plugin::AutomationPolicy)
+
 ## References
 
 
