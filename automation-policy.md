@@ -133,6 +133,12 @@ These may not require human moderation.
 
 Automated tools can create and upload releases without human intervention
 
+### Models
+
+This is an optional list of model IDs used for Automated Actions, and (when known) Automated_Contributions.
+
+It is reocommended that you use model IDs from the [AI/ML API Model Database](https://docs.aimlapi.com/api-references/model-database), but it is not a requirement.
+
 ### Metadata
 
 The JSON schema for the automation policy is
@@ -178,6 +184,13 @@ The JSON schema for the automation policy is
     "automated_actions": {
       "description": "A level of how maintainers may use automated changes",
       "enum": [ "none", "comment", "issue", "code_request", "code_change", "release" ]
+    },
+    "models": {
+       "description": "A list of models used for automated_actions",
+       "type": "array",
+       "items": {
+           "type": "string"
+       }
     }
   },
   "required": [ "version", "code_generation", "automated_contributions", "automated_actions" ]
