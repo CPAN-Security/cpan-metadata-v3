@@ -1,6 +1,6 @@
 # Metadata v3 Directory
 
-The "metadata directory" is a directory in the root of the distribution and software repository named `CPAN-META`.
+The "metadata directory" is a subdirectory in the root of the distribution and software repository named `.well-known/CPAN-META`.
 
 All files and subdirectories saved in the metadata directory will have [well-known names](well-known-names.md).
 
